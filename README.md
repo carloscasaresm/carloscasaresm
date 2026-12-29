@@ -1,16 +1,23 @@
-## Hi there 👋
+### ¡Hola! Soy Carlos Casares 👋
 
-<!--
-**carloscasaresm/carloscasaresm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de **Ingeniería Informática** en la Universidad de Granada.  
+🔧 Apasionado de la tecnología y del hardware: me encanta abrir móviles, consolas y ordenadores rotos para entender cómo funcionan por dentro y aprender a repararlos.  
+💻 Dando mis primeros pasos en programación y construyendo mis primeros proyectos paso a paso.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Con qué estoy trasteando ahora
+- **Lenguajes:** C++
+- **Hardware & Maker:** Arduino, Raspberry Pi 4, diagnóstico y reparación de dispositivos
+- **Herramientas:** Git & GitHub (aprendiendo)
+
+---
+
+### 🚀 Próximos objetivos
+- Subir mis primeros proyectos de software y hardware a GitHub
+- Documentar lo que aprendo por el camino
+
+---
+
+### 📫 Conecta conmigo
+- **LinkedIn:** [Carlos Casares Moreno](https://www.linkedin.com/in/carlos-casares-moreno)
